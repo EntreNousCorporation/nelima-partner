@@ -382,7 +382,7 @@ onMounted(async () => {
                 <p class="text-[12.5px] mb-3 leading-relaxed" style="color: var(--text-muted)">
                     En-tête exact attendu :
                     <code class="text-[11.5px]">matricule;nom;prenom;date_naissance;lieu_naissance;niveau;sexe;classe</code><br />
-                    Les dates s'écrivent JJ-MM-AAAA — <code class="text-[11.5px]">14-09-2015</code> —,
+                    Les dates s'écrivent JJ-MM-AAAA ou JJ/MM/AAAA — <code class="text-[11.5px]">14-09-2015</code> ou <code class="text-[11.5px]">14/09/2015</code> —,
                     et le niveau doit être l'un de ceux que vous avez déclarés, écrit comme il s'affiche (« 4ème », « CP1 »…).
                     <strong>Les colonnes « sexe » et « classe » sont facultatives.</strong>
                     Le sexe s'écrit <code class="text-[11.5px]">M</code> ou
